@@ -10,7 +10,7 @@ are their own paragraphs). Each repo stays under 40 MB (jsDelivr serves at most
 |---|---|---|---|---|
 | `german-rowwad/` | German | Übersetzung der Bedeutungen – Rowwad | [QuranEnc.com](https://quranenc.com/en/browse/german_rwwad) `german_rwwad` — Rowwad Translation Center | 1.0.16 (2026-11-01) |
 | `dutch-rowwad/` | Dutch | Vertaling van de betekenis – Rowwad Vertaalcentrum | [QuranEnc.com](https://quranenc.com/en/browse/dutch_center) `dutch_center` | 2.0.10 (2025-11-19) |
-| `swedish-rowwad/` | Swedish | Översättning av innebörder – Rowad översättning | [QuranEnc.com](https://quranenc.com/en/browse/swedish_rwwad) `swedish_rwwad` | 1.0.2 (2026-06-28) |
+| `swedish-rowwad/` | Swedish | Översättning av innebörder – Rowwad översättning | [QuranEnc.com](https://quranenc.com/en/browse/swedish_rwwad) `swedish_rwwad` | 1.0.2 (2026-06-28) |
 | `portuguese-helmi-nasr/` | Portuguese | Tradução dos significados – Helmy Nasr | [QuranEnc.com](https://quranenc.com/en/browse/portuguese_nasr) `portuguese_nasr` | 1.4.1 (2026-02-23) |
 | `greek-rowwad/` | Greek | Μετάφραση των νοημάτων – Κέντρο Μεταφράσεων Rowwad | [QuranEnc.com](https://quranenc.com/en/browse/greek_rwwad) `greek_rwwad` | 1.0.2 (2024-09-02) |
 | `croatian-rowwad/` | Croatian | Prijevod značenja – Prevoditeljski centar Ruvvad | [QuranEnc.com](https://quranenc.com/en/browse/croatian_rwwad) `croatian_rwwad` | 1.0.1 (2025-05-24) |
