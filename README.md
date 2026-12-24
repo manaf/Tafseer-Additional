@@ -27,7 +27,7 @@ are their own paragraphs). Each repo stays under 40 MB (jsDelivr serves at most
 | `kazakh-altai/` | Kazakh | Kazakh Translation - Khalifa Altai | [QuranEnc.com](https://quranenc.com/en/browse/kazakh_altai) `kazakh_altai` | 1.0.0 (2017-03-29) |
 | `tajik-rowwad/` | Tajik | Тарҷумаи тоҷикӣ - Маркази тарҷумаи "Руввод" | [QuranEnc.com](https://quranenc.com/en/browse/tajik_arifi) `tajik_arifi` | 1.0.2 (2024-04-23) |
 | `tajik-khoja-mirov/` | Tajik | Тарҷумаи тоҷикӣ - Хуҷамиров Хуҷамир | [QuranEnc.com](https://quranenc.com/en/browse/tajik_khawaja) `tajik_khawaja` | 1.0.2 (2022-01-24) |
-| `gujarati-al-omari/` | Gujarati | ગુજરાતી ભાષામાં અનુવાદ - રબ્બિલ ઉમરી | [QuranEnc.com](https://quranenc.com/en/browse/gujarati_omari) `gujarati_omari` | 1.1.3 (2025-02-26) |
+| `gujarati-al-omari/` | Gujarati | ગુજરાતી ભાષામાં અનુવાદ - રબ્બિલ ઉમરી | [QuranEnc.com](https://quranenc.com/en/browse/gujarati_omari) `gujarati_omari` | 1.1.4 (2026-12-23) |
 | `kannada-hamza-butur/` | Kannada | ಕನ್ನಡ ಅನುವಾದ - ಹಂಝ ಪುತ್ತೂರು | [QuranEnc.com](https://quranenc.com/en/browse/kannada_hamza) `kannada_hamza` | 1.0.3 (2024-03-16) |
 | `kannada-bashir-misuri/` | Kannada | ಕನ್ನಡ ಅನುವಾದ - ಬಶೀರ್ ಮೈಸೂರಿ | [QuranEnc.com](https://quranenc.com/en/browse/kannada_bashir) `kannada_bashir` | 1.0.1 (2025-06-26) |
 | `bisaya-rowwad/` | Bisaya | Filipino Translation (Bisayan) - Rowwad Translation Center | [QuranEnc.com](https://quranenc.com/en/browse/bisayan_rwwad) `bisayan_rwwad` | 1.1.3 (2025-12-23) |
