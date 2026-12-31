@@ -22,8 +22,8 @@ are their own paragraphs). Each repo stays under 40 MB (jsDelivr serves at most
 | `moore-rowwad/` | Mooré | Sẽn lebg ne Moorã - Goɑmã lebgr sãntrã | [QuranEnc.com](https://quranenc.com/en/browse/moore_rwwad) `moore_rwwad` | 1.0.2 (2026-09-22) |
 | `oromo-rowwad/` | Oromo | Hiikka Afaan Oromoo - Wiirtuu Ruwwaada Tarjamaa | [QuranEnc.com](https://quranenc.com/en/browse/oromo_rwwad) `oromo_rwwad` | 1.0.1 (2026-11-19) |
 | `amharic-sadiq/` | Amharic | የአማርኛ ትርጉም - በመሐመድ ሳዲቅ | [QuranEnc.com](https://quranenc.com/en/browse/amharic_sadiq) `amharic_sadiq` | 1.1.2 (2025-06-25) |
-| `malagasy-rowwad/` | Malagasy | Malagasy Translation - Rowwad Translation Center | [QuranEnc.com](https://quranenc.com/en/browse/malagasy_rwwad) `malagasy_rwwad` | 1.0.1 (2024-10-15) |
-| `korean-hamid-choi/` | Korean | 한국어 번역 - 하미드 최 | [QuranEnc.com](https://quranenc.com/en/browse/korean_hamid) `korean_hamid` | 1.0.5 (2026-10-07) |
+| `malagasy-rowwad/` | Malagasy | Malagasy Translation - Rowwad Translation Center | [QuranEnc.com](https://quranenc.com/en/browse/malagasy_rwwad) `malagasy_rwwad` | 1.0.2 (2026-12-30) |
+| `korean-hamid-choi/` | Korean | 한국어 번역 - 하미드 최 | [QuranEnc.com](https://quranenc.com/en/browse/korean_hamid) `korean_hamid` | 1.0.6 (2026-12-29) |
 | `kazakh-altai/` | Kazakh | Kazakh Translation - Khalifa Altai | [QuranEnc.com](https://quranenc.com/en/browse/kazakh_altai) `kazakh_altai` | 1.0.0 (2017-03-29) |
 | `tajik-rowwad/` | Tajik | Тарҷумаи тоҷикӣ - Маркази тарҷумаи "Руввод" | [QuranEnc.com](https://quranenc.com/en/browse/tajik_arifi) `tajik_arifi` | 1.0.2 (2024-04-23) |
 | `tajik-khoja-mirov/` | Tajik | Тарҷумаи тоҷикӣ - Хуҷамиров Хуҷамир | [QuranEnc.com](https://quranenc.com/en/browse/tajik_khawaja) `tajik_khawaja` | 1.0.2 (2022-01-24) |
